@@ -1,0 +1,142 @@
+[
+  {
+    "id": "Q01",
+    "question": "Who is the CEO of the company that produces the Model Y?",
+    "expected_entities": ["Elon Musk", "Tesla"],
+    "hop": 2,
+    "note": "Model Y <-PRODUCES- Tesla -CEO_OF-> Elon Musk"
+  },
+  {
+    "id": "Q02",
+    "question": "Which battery or electronics companies does Tesla partner with?",
+    "expected_entities": ["LG", "SK"],
+    "hop": 1,
+    "note": "Tesla -PARTNERS_WITH-> LG, SK"
+  },
+  {
+    "id": "Q03",
+    "question": "What products does the company led by Ola Kallenius supply?",
+    "expected_entities": ["eSprinter", "E-Class", "MB.OS"],
+    "hop": 2,
+    "note": "Ola Kallenius -CEO_OF-> Mercedes-Benz -SUPPLIES-> products"
+  },
+  {
+    "id": "Q04",
+    "question": "Berkshire Hathaway invested in which EV company, and what does that company produce?",
+    "expected_entities": ["BYD", "EVs"],
+    "hop": 2,
+    "note": "Berkshire -INVESTED_IN-> BYD -PRODUCES-> EVs"
+  },
+  {
+    "id": "Q05",
+    "question": "Who are Tesla's main competitors?",
+    "expected_entities": ["Rivian", "Ford", "BYD", "General Motors"],
+    "hop": 1,
+    "note": "Tesla -COMPETES_WITH-> many"
+  },
+  {
+    "id": "Q06",
+    "question": "Which policy supports Tesla, and who supports that policy?",
+    "expected_entities": ["Inflation Reduction Act", "Biden administration"],
+    "hop": 2,
+    "note": "IRA -SUPPORTS-> Tesla; Biden admin -SUPPORTS-> IRA"
+  },
+  {
+    "id": "Q07",
+    "question": "Who is the CEO of VinFast and what does VinFast produce?",
+    "expected_entities": ["Thuy Le", "Electric vehicles"],
+    "hop": 2,
+    "note": "VinFast -CEO_OF-> Thuy Le; VinFast -PRODUCES-> EVs"
+  },
+  {
+    "id": "Q08",
+    "question": "What does Nikola Corporation supply?",
+    "expected_entities": ["HYLA Hydrogen Refueling Stations", "Bosch Fuel Cell"],
+    "hop": 1,
+    "note": "Nikola -SUPPLIES-> products"
+  },
+  {
+    "id": "Q09",
+    "question": "Which company partnered with Honda?",
+    "expected_entities": ["General Motors"],
+    "hop": 1,
+    "note": "General Motors -PARTNERS_WITH-> Honda"
+  },
+  {
+    "id": "Q10",
+    "question": "Who is the CEO of ZEEKR, and which corporate group does ZEEKR partner with?",
+    "expected_entities": ["Andy An", "Geely Group"],
+    "hop": 2,
+    "note": "ZEEKR -CEO_OF-> Andy An; ZEEKR -PARTNERS_WITH-> Geely"
+  },
+  {
+    "id": "Q11",
+    "question": "Which investors invested in Tesla?",
+    "expected_entities": ["China", "Krane Funds Advisors"],
+    "hop": 1,
+    "note": "investor -INVESTED_IN-> Tesla"
+  },
+  {
+    "id": "Q12",
+    "question": "What vehicle models does Tesla produce?",
+    "expected_entities": ["Model Y", "Model 3", "Model X"],
+    "hop": 1,
+    "note": "Tesla -PRODUCES-> models"
+  },
+  {
+    "id": "Q13",
+    "question": "Who is the CEO of the company that produces the R1S?",
+    "expected_entities": ["Rivian"],
+    "hop": 2,
+    "note": "R1S <-PRODUCES- Rivian (CEO có thể không có trong graph)"
+  },
+  {
+    "id": "Q14",
+    "question": "What does CATL supply and to which country?",
+    "expected_entities": ["China"],
+    "hop": 1,
+    "note": "CATL -SUPPLIES-> China"
+  },
+  {
+    "id": "Q15",
+    "question": "Which company produces the Lyriq?",
+    "expected_entities": ["Cadillac"],
+    "hop": 1,
+    "note": "Cadillac -PRODUCES-> Lyriq"
+  },
+  {
+    "id": "Q16",
+    "question": "Tesla competes with which Chinese EV maker that Berkshire Hathaway also invested in?",
+    "expected_entities": ["BYD"],
+    "hop": 2,
+    "note": "Tesla -COMPETES_WITH-> BYD <-INVESTED_IN- Berkshire (intersection)"
+  },
+  {
+    "id": "Q17",
+    "question": "Which company does Geely Group relate to in the EV sector?",
+    "expected_entities": ["ZEEKR"],
+    "hop": 1,
+    "note": "ZEEKR -PARTNERS_WITH-> Geely Group"
+  },
+  {
+    "id": "Q18",
+    "question": "Name the EV companies headquartered in or strongly associated with China.",
+    "expected_entities": ["BYD", "NIO", "Li Auto"],
+    "hop": 2,
+    "note": "China hub -> BYD, Li Auto, NIO"
+  },
+  {
+    "id": "Q19",
+    "question": "What does the Inflation Reduction Act do for the US EV market?",
+    "expected_entities": ["Tesla", "supports"],
+    "hop": 1,
+    "note": "IRA -SUPPORTS-> Tesla / EV market"
+  },
+  {
+    "id": "Q20",
+    "question": "Who leads Tesla and what models and partners are connected to that company?",
+    "expected_entities": ["Elon Musk", "Model 3", "LG"],
+    "hop": 2,
+    "note": "Tesla -> Elon Musk (CEO), models, partners (multi-relation 2-hop)"
+  }
+]
